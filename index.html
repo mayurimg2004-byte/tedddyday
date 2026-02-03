@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Happy Teddy Day 🧸</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  overflow-y: scroll;
+}
+
+.slide {
+  height: 100vh;
+  width: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Backgrounds */
+.slide1 { background: #f8eee7; }
+.slide2 { background: #f3e6df; }
+.slide3 { background: #f6ebe3; }
+.slide4 { background: #f2e4dc; }
+.slide5 { background: #eaded6; }
+
+/* Teddy */
+.teddy {
+  font-size: 120px;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.big-teddy {
+  font-size: 160px;
+  margin-bottom: 24px;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Text styles */
+.main-text {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.sub-text {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.small-text {
+  font-size: 18px;
+  opacity: 0.7;
+  margin-top: 16px;
+}
+
+/* Notes */
+.notes {
+  margin-top: 20px;
+}
+
+.note {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 14px 0;
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.note:nth-child(1) { animation-delay: 0.5s; }
+.note:nth-child(2) { animation-delay: 1.2s; }
+.note:nth-child(3) { animation-delay: 1.9s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(-6px);
+  }
+}
+
+/* Swipe hint */
+.swipe {
+  position: absolute;
+  bottom: 20px;
+  font-size: 16px;
+  opacity: 0.5;
+}
+</style>
+</head>
+
+<body>
+
+<!-- SLIDE 1 -->
+<section class="slide slide1">
+  <div class="teddy">🧸🤍</div>
+  <div class="main-text">Some things are made to stay.</div>
+  <div class="sub-text">Teddies are one of them.</div>
+  <div class="small-text">Tap the teddy.</div>
+  <div class="swipe">⬇ Swipe</div>
+</section>
+
+<!-- SLIDE 2 -->
+<section class="slide slide2">
+  <div class="teddy">🧸✨</div>
+  <div class="main-text">This is your place of comfort.</div>
+  <div class="sub-text">No noise. No rush. Just calm.</div>
+  <div class="swipe">⬇ Swipe</div>
+</section>
+
+<!-- SLIDE 3 -->
+<section class="slide slide3">
+  <div class="teddy">🧸💌</div>
+  <div class="main-text">These are just for you.</div>
+  <div class="notes">
+    <div class="note">• I’m proud of you.</div>
+    <div class="note">• You are the best boyfriend.</div>
+    <div class="note">• I love you so much.</div>
+  </div>
+  <div class="swipe">⬇ Swipe</div>
+</section>
+
+<!-- SLIDE 4 -->
+<section class="slide slide4">
+  <div class="teddy">🧸🤍</div>
+  <div class="main-text">Whenever the world feels heavy, come here.</div>
+  <div class="sub-text">I love you so much.</div>
+  <div class="small-text">I am always yours.</div>
+  <div class="swipe">⬇ Swipe</div>
+</section>
+
+<!-- SLIDE 5 -->
+<section class="slide slide5">
+  <div class="big-teddy">🧸🤍</div>
+  <div class="main-text">Happy Teddy Day, baby</div>
+  <div class="sub-text">You’re my comfort, always.</div>
+</section>
+
+</body>
+</html>
